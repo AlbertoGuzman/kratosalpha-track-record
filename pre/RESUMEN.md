@@ -1,6 +1,6 @@
 # kairos — Track Record público
 
-Actualizado: 2026-11-30 05:04h
+Actualizado: 2026-12-01 05:03h
 
 | F. Compra | Ticker | P. Compra | F. Venta | P. Venta | P. Actual | PnL% | Estado |
 |-----------|--------|-----------|----------|----------|-----------|------|--------|
