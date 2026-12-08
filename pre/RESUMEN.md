@@ -1,10 +1,10 @@
 # kairos — Track Record público
 
-Actualizado: 2026-12-07 05:03h
+Actualizado: 2026-12-08 05:02h
 
 | F. Compra | Ticker | P. Compra | F. Venta | P. Venta | P. Actual | PnL% | Estado |
 |-----------|--------|-----------|----------|----------|-----------|------|--------|
-| 2026-12-04 | AAPL | 350.00 | - | - | 346.79 | -0.92% | Abierta |
+| 2026-12-04 | AAPL | 350.00 | 2026-12-07 | 348.22 | - | -0.51% | Cerrada |
 | 2026-12-03 | HCA | 458.88 | 2026-12-04 | 469.64 | - | +2.34% | Cerrada |
 | 2026-12-03 | PKG | 246.42 | 2026-12-03 | 246.65 | - | +0.09% | Cerrada |
 | 2026-12-01 | KDP | 34.38 | 2026-12-02 | 35.16 | - | +2.29% | Cerrada |
@@ -16,4 +16,4 @@ Actualizado: 2026-12-07 05:03h
 | 2026-11-18 | ETR | 107.78 | 2026-11-18 | 108.42 | - | +0.60% | Cerrada |
 | 2026-11-18 | CCL | 28.41 | 2026-11-18 | 29.23 | - | +2.90% | Cerrada |
 
-Operaciones cerradas: 10 · Win rate: 50% · Capital: 9,751€ (-2.49%)
+Operaciones cerradas: 11 · Win rate: 45% · Capital: 9,772€ (-2.28%)
